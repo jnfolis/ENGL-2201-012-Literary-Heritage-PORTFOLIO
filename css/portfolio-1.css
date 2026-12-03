@@ -1,0 +1,211 @@
+
+body {
+	font-family: Trebuchet MS;
+	background: black;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	gap : 10px;
+	}
+
+
+	body::before,
+	body::after {
+    content: "";
+
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    height: 540px;
+    width: 960px;
+
+        background-image:
+        linear-gradient(
+            to bottom,
+            #000 0%,
+            transparent 25%,
+            transparent 75%,
+            #000 100%
+        ),
+    url("../resources/wallpaper.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% auto;
+
+    z-index: -1;
+
+
+    max-width: 50vw;
+    max-heigh: 50vh;
+
+}
+
+			body::before {
+			    left: 0;
+			}
+
+			body::after {
+			    right: 0;
+			}
+
+header {
+
+	font-family: Trebuchet MS;
+	background: #ede4d5;
+	color: Black;
+	max-width: 1100px;
+	min-width: 720px;
+	margin: 0 auto;
+	padding: 16px;
+	border: 3px solid #ede4d5;
+	border-radius: 4px;
+	box-shadow: 0 4px 10px black;
+
+
+	display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 50%;
+    padding: 16px 16px;
+
+    box-sizing: border-box;
+}
+
+header a {
+    color: #321d19;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.2s ease;
+}
+header p {
+    color: #321d19;
+    text-decoration: none;
+    font-size: 24px;
+    transition: color 0.2s ease;
+}
+
+header a:hover {
+    color: #702e00;
+}
+
+
+.nav-left {
+    display: flex;
+    gap: 25px;
+    justify-content: flex-start;
+}
+
+.nav-center {
+	font-size : 16px;
+    text-align: center;
+}
+
+.nav-right {
+    display: flex;
+    gap: 25px;
+    justify-content: flex-end;
+}
+
+
+
+	main {
+	font-family: Trebuchet MS;
+	background: #5169a1;
+	color: #ede4d5;
+	max-width: 750px;
+	min-width: 750px;
+	margin: 0 auto;
+	padding:20px;
+	border: 3px solid #7b8ebc;
+	border-radius: 20px;
+	box-shadow: 0 4px 10px black;
+	flex: 1;
+
+    align-items: center;
+    justify-content: flex-start;
+
+}
+	main section p {
+		font-size : 16px
+	}
+	strong {
+		color : orange;
+	}
+
+/*Portfolio buttons properties*/
+.EntryContents hr {
+	width: 100%;
+	margin: 32px auto;
+ }
+ .page-header {
+	text-align : right;
+	font-size: 12px;
+	justify-content : center;
+
+ }
+
+	/*Portfolio Button Background*/
+	.EntryContents {
+			line-height : 2;
+			margin: 4px;
+			padding: 16px;
+			border: 3px solid #7b8ebc;
+			border-radius: 16px;
+			display: flex;
+			flex-direction : column;
+			gap : 1px;
+			text-decoration: none;
+			justify-content: center;
+			background-color : #3a4b73;
+			color : #ccd4e5;
+}
+	.inlinetitle {
+		text-align : center
+}
+
+
+
+
+
+footer {
+	font-size: 12px;
+	background: #1a2940;
+	font-family: Trebuchet MS;
+	color: #3e6196;
+	max-width: 1100px;
+	margin: 0 auto;
+	padding:16px;
+	border: 2px solid #2f4a73;
+	border-radius: 4px;
+	min-width: 720px;
+	max-width: 720px;
+
+}
+
+footer a {
+    color: #2f4a73;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.2s ease;
+    display: flex;
+}
+footer a:hover {
+    color: #3e6196;
+}
+
+
+.nav-left-foot{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-center-foot {
+	font-size : 16px;
+    text-align: center;
+}
+
+.nav-right-foot {
+    display: flex;
+    gap: 20px;
+}
